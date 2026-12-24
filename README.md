@@ -3,7 +3,7 @@
 A retro horror boomer shooter set in **Tenebrano**, a cursed hill village inspired by Lunigiana (Italy).
 Made with [Godot](https://godotengine.org). Free demo, still in development: expect bugs.
 
-You are **Malanotte**, the village sorcerer, buried alive by the peasants who feared your magic.
+You are **Malanotte**, the village sorcerer, buried alive one night by the peasants who feared your magic. You died in the grave.
 A sect of occultists steals the saint's relics and hides them in the alleys, and their ritual brings you back from the grave. Now it's their turn.
 
 ## Download
